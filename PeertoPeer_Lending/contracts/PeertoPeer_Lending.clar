@@ -144,7 +144,6 @@
     (ok loan-id)
   )
 )
-
 ;; Fund a loan
 (define-public (fund-loan (loan-id uint) (current-timestamp uint))
   (let
