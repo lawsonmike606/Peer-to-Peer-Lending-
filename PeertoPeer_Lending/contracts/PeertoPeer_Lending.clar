@@ -91,7 +91,6 @@
     (+ amount interest)
   )
 )
-
 (define-read-only (get-platform-fee-percentage)
   (var-get platform-fee-percentage)
 )
