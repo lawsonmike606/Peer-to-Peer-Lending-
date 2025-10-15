@@ -274,7 +274,6 @@
     (ok true)
   )
 )
-
 ;; Partial repayment function
 (define-public (make-partial-repayment (loan-id uint) (amount uint))
   (let
