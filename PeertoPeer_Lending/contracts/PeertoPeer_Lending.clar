@@ -110,7 +110,6 @@
 )
 
 ;; Public functions
-
 ;; Create a loan request
 (define-public (create-loan-request (amount uint) (interest-rate uint) (duration uint) (current-timestamp uint))
   (let
