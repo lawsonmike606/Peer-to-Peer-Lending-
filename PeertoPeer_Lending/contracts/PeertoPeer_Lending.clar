@@ -182,7 +182,6 @@
     (ok true)
   )
 )
-
 ;; Repay loan
 (define-public (repay-loan (loan-id uint))
   (let
