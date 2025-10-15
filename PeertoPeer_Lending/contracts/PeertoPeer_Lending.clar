@@ -222,7 +222,6 @@
     (ok true)
   )
 )
-
 ;; Cancel loan request (only if not funded)
 (define-public (cancel-loan-request (loan-id uint))
   (let
