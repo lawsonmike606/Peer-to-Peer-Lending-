@@ -238,7 +238,6 @@
     (ok true)
   )
 )
-
 ;; Mark loan as defaulted (can be called by lender after due date)
 (define-public (mark-as-defaulted (loan-id uint) (current-timestamp uint))
   (let
